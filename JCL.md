@@ -11,7 +11,7 @@ WIP
 # Argumentos principales
 ## Argumento `JOB`
 El argumento `JOB` define los parámetros globales del trabajo. Se define con el nombre del trabajo (máx. 8, la palabra reservada `JOB` y posteriormente los parámetros que se deseen añadir.
-En caso de tener varios parámetros, estos no deben superar la **columna 16**, y deben estar separados por comas. [[JCL - parametros | Lista de parámetros]].
+En caso de tener varios parámetros, estos no deben superar la **columna 16**, y deben estar separados por comas. [Lista de parámetros](#lista-de-parámetros).
 
 ```jcl
 //{nombre del trabajo} JOB {parametro 1},
