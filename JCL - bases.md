@@ -1,5 +1,27 @@
 # Sintaxis
-WIP
+
+Dentro de JCL, solo están permitidos el uso de **mayúsculas**.
+
+## Sentencias
+
+Todas las sentencias tienen de **prefijo** `//` (en las columnas 1-2).
+
+La mayoría de parámetros unidos al prefijo (en la columna 3) se consideran nombres lógicos para la funciones de su argumento, llegando a ser opcional en algunos casos (desarrollado en cada argumento).
+Mas tarde, con mínimo un espacio del prefijo o de su nombre lógico, se establecerá el parámetro principal de la sentencia con sus parámetros.
+
+Una sentencia formada únicamente por el prefijo, es decir, una línea vacía solamente con `//`, finalizara la cadena en esa línea.
+
+Las sentencias **no deben superar la columna 72**.
+
+Además, por norma general, las sentencias que usen líneas extra (por ejemplo en sus parámetros), deberán empezar antes de la columna 16, manteniendo el prefijo `//` en la columna 1-2.
+
+## Comentarios
+Para realizar comentarios, se añade un `*` en la columna 3, justo después del prefijo `//`.
+No se pueden establecer comentarios en la primera línea del programa.
+```jcl title:'ejemplo de comentario'
+//* comentario generico
+//******************* COMENTARIO DE TITULO *******************
+```
 
 # Argumentos principales
 
@@ -14,8 +36,8 @@ En caso de tener varios parámetros, estos no deben superar la **columna 16**, y
 //*****                   | la columna 16
 ```
 
-En caso de usar este parámetro, deberá empezar en la primera línea, ya que no se puede establecer tras otros parámetros ni se permiten comentarios escritos en líneas anteriores.
-Este parámetro es opcional, si no lo añades, el sistema te pedirá un nombre para el trabajo en cada ejecución.
+En caso de usar este parámetro, **deberá empezar en la primera línea**, ya que no se puede establecer tras otros parámetros ni se permiten comentarios escritos en líneas anteriores.
+Este parámetro es **opcional**, si no lo añades, el sistema te pedirá un nombre para el trabajo en cada ejecución.
 
 ### Estándares personales
 *JCL no tiene unos estándares definidos, estos estándares son personales.*
